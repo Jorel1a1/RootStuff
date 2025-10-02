@@ -1,0 +1,86 @@
+{
+  "hoto": [
+    {
+      "name": "HOTO Form",
+      "content": "To handover your club, fill this up with the position details, responsibilities and club activities along with the Club Handover Inventory list and mail it to OSL.",
+      "type": "doc",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/HOTO/HOTO_Form_2023.docx"
+    },
+    {
+      "name": "New Position Form",
+      "content": "To add a new relevant EXCO position to your fifth row.",
+      "type": "doc",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/HOTO/HOTO_Annex_A_New%20Position_2023.docx"
+    },
+    {
+      "name": "Inventory List",
+      "content": "To handover your club, fill this up along with the HOTO form and enter the items the club is handing over along with their details and storage location.",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/HOTO/HOTO_Inventory_List_2023.xlsx"
+    }
+  ],
+  "applications": [
+    {
+      "name": "Student Organisation Formation Timeline",
+      "content": "This is the timeline of the steps your new interest group needs to take note of.",
+      "type": "pdf",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Application/Student%20Organisation%20Formation%20Timeline_2023.pdf"
+    },
+    {
+      "name": "Interest Group Application Form",
+      "content": "Thinking of starting a new interest group? Fill this up and send it to  ROOT’s Student Relations Team.",
+      "type": "doc",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Application/Interest%20Group%20Application%20Form_2023.docx"
+    },
+    {
+      "name": "Club Application Form",
+      "content": "If your interest group/probationary club intends to apply for a probationary/official club, fill up this form and send it to your Cluster Rep, ROOT Student Relations and OSL.",
+      "type": "doc",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Application/Club%20Application%20Form_2023.docx"
+    },
+    {
+      "name": "Student Organisation Performance Appraisal Checklist",
+      "content": "Gearing up to Pulse Check, this is an official checklist you can use to check the health of your Interest Group/Probationary Club/Official Club\n                ",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Student%20Organisation%20Performance%20Appraisal%20Checklist_2024.pdf"
+    },
+    {
+      "name": "Competition Form",
+      "content": "If your club intends to join a competition, fill up this form with details and submit to OSL.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Competition%20Form%20(Dec%202024).docx"
+    }
+  ],
+  "pulseCheck": [
+    {
+      "name": "Annual Report Template",
+      "content": "Pulse Check document that consists of all the events your club has organised in the past year. Submit to OSL before the pulse check/specified date.",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Pulse%20Check/Pulse_Check_Annual_Report_Template_2023.xlsx"
+    },
+    {
+      "name": "Budget Plan Template",
+      "content": "Pulse Check Document to be filled up with the amount of budget you're looking to get, along with the breakdown and source of the funds.",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Pulse%20Check/Pulse_Check_Budget_Plan_Template_2023.xlsx"
+    },
+    {
+      "name": "List of Current Members",
+      "content": "Pulse Check Document that consists of all of your club's current members.",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Pulse%20Check/Pulse_Check_List_of_Current_Members_2023.xlsx"
+    },
+    {
+      "name": "Transaction Register Template",
+      "content": "Format for Invoices: IVFYY-XXX-VVVV\n\nFormat for Student Claim Forms: SCFYY-XXX-VVVV\n\nYY: Financial Year (FY) E.g 17 refers to financial year 2017 which is the period from April 2017 to March 2018\nXXX: Last 3 digits of the club’s Project Code\nVVVV: Running number, starting with ‘0001’ at the start of Financial Year",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Pulse%20Check/Pulse_Check_Transaction_Register_Template_2023.xlsx"
+    },
+    {
+      "name": "Work Plan Template",
+      "content": "Pulse Check Document to fill up with the events your club plans to organise in the coming year, along with objectives, description, venue and other details.",
+      "type": "xls",
+      "url": "https://storage.googleapis.com/rootsite/forms/fifthrows/Pulse%20Check/Pulse_Check_Work_Plan_Template_2023.xlsx"
+    }
+  ]
+}

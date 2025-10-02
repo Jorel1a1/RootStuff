@@ -1,0 +1,90 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import "./navBarDropDown.css";
+@import "./custom-utilities.postcss";
+
+/* Custom Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Montserrat");
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url('https://fonts.cdnfonts.com/css/blanka');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+html {
+    font-family: "Lato", "Segoe UI", "Roboto", "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+
+#resources-bg{
+    background: linear-gradient(180deg, #efeeeb 50%, #52001b 50%);
+}
+
+.secondary-bg{
+    background: #efeeeb;
+}
+
+#resourcesidebar .nav-item{
+    border-radius: 0;
+    opacity: 0.4;
+}
+
+#resourcesidebar .nav-item:hover, #resourcesidebar .nav-item.active{
+    opacity: 1;
+    background-color: white;
+}
+
+#resourcesidebar .nav-item::before{
+    content: "|";
+    margin-right: 1rem;
+}
+
+#resourcesidebar .nav-item::before:hover{
+    opacity: 1;
+}
+
+#stuorgbanneroverlay{
+    background: linear-gradient(135deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.7) 33%, rgba(255,255,255,0) 100%);
+    backdrop-filter: blur(3px);
+}
+
+#globalIndividuals{
+}
+
+.indivpic{
+    border-radius: 120px 60px 120px 0px;
+}
+
+@media only screen and (max-width: 1540px){
+    .indivpic{
+        border-radius: 90px 45px 90px 0px;
+    }
+}
+
+@media only screen and (max-width: 640px){
+    .indivpic{
+        border-radius: 60px 30px 60px 0px;
+    }
+}
+
+#divider{
+    background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgb(255,255,255,255) 50%, rgba(0,0,0,0) 100%);
+}
+
+#aboutTabs > div.cursor-pointer.active::after{
+    width: 100%;
+}
+
+#aboutTabs > div.cursor-pointer::after{
+    content: '';
+    width: 0%;
+    margin-top: 10px;
+    border-bottom: 2px solid white;
+    display: block;
+    transition: width 0.5s;
+}
+
+#aboutTabs > div.cursor-pointer:hover::after{
+    width: 100%;
+}

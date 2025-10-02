@@ -1,0 +1,17 @@
+.dropDownMenu{
+    position: absolute;
+    margin-left:-2rem;
+    margin-top:0.5rem;
+    background-color:#52001b;
+    padding:1rem 2rem;
+    border-radius: 1rem;
+    box-shadow: black 6px 6px 10px;
+}
+
+.dropDownMenu .nav-link{ 
+    margin:0;
+}
+
+.dropDown:hover .dropDownMenu{
+    display: block;
+}

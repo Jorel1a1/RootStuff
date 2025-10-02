@@ -1,0 +1,286 @@
+{
+  "events": [
+    {
+      "name": "Event Proposal Form",
+      "content": "The Event Proposal Form is the first step to officially plan your event. Fill up the form and submit it to ROOT Events & Welfare Department and OSL at least 4 weeks before the event day.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/events/Event%20Proposal%20Form%20(Aug%202022).docx"
+    },
+    {
+      "name": "External Activity Form",
+      "content": "The External Activity Form is for external events that are held outside school and not organised by the club for SUTD students. Fill in the form before the event day and submit the EAF to ROOT Events & Welfare Department and  OSL.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/events/External%20Activity%20Form%20(Dec%202024).docx"
+    },
+    {
+      "name": "Risk Assessment Form",
+      "content": "The Risk Assessment Form is required for your event to be approved, unless there are obviously and clearly no risks involved. Complete the RAF and submit it  together with your EPF to ROOT Events & Welfare Department.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/events/Annex%20A%20Risk%20Assessment%20Form.xlsx"
+    },
+    {
+      "name": "Creative Media (CM) Form",
+      "content": "Wish to put up a poster in the school or publicise your event on IG @sutdlife? Fill up this form and email it together with your text content and send it as a PDF file with your collaterals to media_marketing@studentgov.sutd.edu.sg",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/events/ROOT_CM_Form%20031023.docx"
+    }
+  ],
+  "finance": [
+    {
+      "name": "Student Organisation Finance Guidelines",
+      "content": "The Student Organisation Finance Guidelines provide the procedures that all clubs are to adhere to in order to ensure appropriate financial governance. All clubs are to be familiar with the processes and guidelines mentioned in the document.",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/OSL_SUTDStdntOrgFinGuide__20241111.pdf"
+    },
+    {
+      "name": "Purchase Request Form",
+      "content": "For purchases below $300 (Up to $299.99). Ensure that approval is obtained  before purchase . Submit the completed form alongside the Student Claim Form or an Invoice.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Purchase%20Request%20Form%20(Apr%202023).pdf"
+    },
+    {
+      "name": "Purchase Award Form",
+      "content": "For purchases $300.00 and above, get three quotations and fill them in the Purchase Award Form. Ensure that the quotations are comparable with the same items. Seek approval from the treasurer  and  the President/Vice President before the purchase. For purchases costing $1000.00 and above, approval is needed from OSL as well. Submit the completed form alongside the Student Claim Form or an Invoice.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Purchase%20Award%20Form%20(Apr%202023).pdf"
+    },
+    {
+      "name": "Invoice",
+      "content": "Ensure that the invoice contains the words “Invoice” and “Invoice Number” and is billed to “Singapore University of Technology and Design”. Supplier must accept 30-day payment terms as well.\n\nRecord the following details on the invoice:\n\nInvoice Reference Number\nSign of Treasurer\nTitle of Treasurer\nName of Student Organisation\nDate\nSubmit the invoice alongside the purchase award form/request form to OSL promptly within 3 days.",
+      "type": "",
+      "url": ""
+    },
+    {
+      "name": "Transaction Register: Reference Number",
+      "content": "Format for Invoices: IVFYY-XXX-VVVV\n\nFormat for Student Claim Forms: SCFYY-XXX-VVVV\n\nYY: Financial Year (FY) E.g 17 refers to financial year 2017 which is the period from April 2017 to March 2018\nXXX: Last 3 digits of the club’s Project Code\nVVVV: Running number, starting with ‘0001’ at the start of Financial Year",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Transaction%20Register%20(Apr%202023).xlsx"
+    },
+
+    {
+      "name": "Concur Guide",
+      "content": "The guide is to be used by claimant, Treasurer, and President. ",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/SUTD_SAP_Concur_User_Guide_(Student_Claim)_V3.0.pdf"
+    },
+    {
+      "name": "Prize Acknowledgement Sheet",
+      "content": "This form is to be filled up by the organiser and signed off by the prize winner upon collection of prize.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Prize%20Acknowledgement%20Sheet%20Apr%202016.docx"
+    },
+
+    {
+      "name": "Concur FAQ",
+      "content": "The FAQ is to be used by claimant, Treasurer and President.",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Concur_FAQ_Student_Claim.V1.pdf"
+    },
+
+    {
+      "name": "DBS Max Wallet User Guide",
+      "content": "The guide is to be used by Treasurer.",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/DBS%20MAX%20Wallet%20User%20Guide.pdf"
+    },
+    {
+      "name": "DBS Max Income Deposit Form",
+      "content": "Treasurer should submit this to Student Life within one working day after final collection",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/DBS%20Max%20Income%20Deposit%20Form%20(020323).xlsx"
+    },
+    {
+      "name": "Purchase Order Form ",
+      "content": "You may find more information of the Purchase Order in the Student Organisation Finance Guidelines in the Root website.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/finance/Purchase%20Order%20Form.docx"
+    }
+  ],
+  "student-orgs": [
+    {
+      "name": "Student Organisation Management Package",
+      "content": "The overall guide for managing a Student Organisation!",
+      "type": "ppt",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Student%20Organisation%20Management%20Package%202024.pdf"
+    },
+    {
+      "name": "Student Organisation Handbook",
+      "content": "A handbook on the general guidelines for organising activities and events. ",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/OSL_SUTDStdntOrgHandbook__20241111.pdf"
+    },
+    {
+      "name": "Student Org Package",
+      "content": "A student leader’s guide to forms for student organisations in school.",
+      "type": "link",
+      "url": "https://docs.google.com/presentation/d/1ZAK2lDZZB7eRgO0mDi2hTl13_7hoAYhCexJ-XMnG79k/edit?usp=sharing"
+    },
+    {
+      "name": "Club Constitution Template",
+      "content": "This is the constitution template for official clubs, probationary clubs and interest groups!",
+      "type": "pdf",
+      "url": ""
+    }
+  ],
+  "hoto": [
+    {
+      "name": "HOTO Form",
+      "content": "To handover your club, fill this up with the position details, responsibilities and club activities along with the Club Handover Inventory list and mail it to OSL.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/HOTO_Form_2023.docx"
+    },
+    {
+      "name": "New Position Form",
+      "content": "To add a new relevant EXCO position to your student organisation.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/HOTO_Annex_A_New%20Position_2023.docx"
+    },
+    {
+      "name": "Inventory List",
+      "content": "To handover your club, fill this up along with the HOTO form and enter the items the club is handing over along with their details and storage location.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/HOTO_Inventory_List_2023.xlsx"
+    }
+  ],
+  "applications": [
+    {
+      "name": "Student Organisation Formation Timeline",
+      "content": "This is the timeline of the steps your new interest group needs to take note of.",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Student%20Organisation%20Formation%20Timeline_2023.pdf"
+    },
+    {
+      "name": "Interest Group Application Form",
+      "content": "Thinking of starting a new interest group? Fill this up and send it to  ROOT’s Student Relations Team.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Interest%20Group%20Application%20Form_2023.docx"
+    },
+    {
+      "name": "Club Application Form",
+      "content": "If your interest group/probationary club intends to apply for a probationary/official club, fill up this form and send it to your Cluster Rep, ROOT Student Relations and OSL.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Club%20Application%20Form_2023.docx"
+    },
+    {
+      "name": "Student Organisation Performance Appraisal Checklist",
+      "content": "Gearing up to Pulse Check, this is an official checklist you can use to check the health of your Interest Group/Probationary Club/Official Club\n                ",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Student%20Organisation%20Performance%20Appraisal%20Checklist_2023.pdf"
+    },
+    {
+      "name": "Competition Form",
+      "content": "If your club intends to join a competition, fill up this form with details and submit to OSL.",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Competition%20Form%20Apr%202016.docx"
+    }
+  ],
+  "pulseCheck": [
+    {
+      "name": "Annual Report Template",
+      "content": "Pulse Check document that consists of all the events your club has organised in the past year. Submit to OSL before the pulse check/specified date.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Pulse_Check_Annual_Report_Template_2023.xlsx"
+    },
+    {
+      "name": "Budget Plan Template",
+      "content": "Pulse Check Document to be filled up with the amount of budget you're looking to get, along with the breakdown and source of the funds.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Pulse_Check_Budget_Plan_Template_2023.xlsx"
+    },
+    {
+      "name": "List of Current Members",
+      "content": "Pulse Check Document that consists of all of your club's current members.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Pulse_Check_List_of_Current_Members_2023.xlsx"
+    },
+    {
+      "name": "Transaction Register Template",
+      "content": "Format for Invoices: IVFYY-XXX-VVVV\n\nFormat for Student Claim Forms: SCFYY-XXX-VVVV\n\nYY: Financial Year (FY) E.g 17 refers to financial year 2017 which is the period from April 2017 to March 2018\nXXX: Last 3 digits of the club’s Project Code\nVVVV: Running number, starting with ‘0001’ at the start of Financial Year",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Pulse_Check_Transaction_Register_Template_2023.xlsx"
+    },
+    {
+      "name": "Work Plan Template",
+      "content": "Pulse Check Document to fill up with the events your club plans to organise in the coming year, along with objectives, description, venue and other details.",
+      "type": "xls",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/fifthrow/Pulse_Check_Work_Plan_Template_2023.xlsx"
+    }
+  ],
+  "guidelines": [
+    {
+      "name": "Student Association Constitution",
+      "content": "",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/guidelines/Student%20Association%20Constitution_finalised.docx"
+    },
+    {
+      "name": "Meeting Regulations",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/guidelines/Meeting%20Regulations_Final%20Draft.pdf"
+    },
+    {
+      "name": "Election Code",
+      "content": "",
+      "type": "doc",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/guidelines/Election%20Code_finalised.docx"
+    }
+  ],
+  "archives": [
+    {
+      "name": "Spring 2022 DSM",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Latest%20updates%20from%20DIALOgue%20with%20senior%20management.pdf"
+    },
+    {
+      "name": "10th ROOT Cabinet Roadmap 2021 ",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/10th%20ROOT%20Roadmap%202022.pdf"
+    },
+    {
+      "name": "Subject Enrolment Exercise Fall 2021",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Subject%20Enrolment%20Execise%20Fall%202021.pdf"
+    },
+    {
+      "name": "Pre-DSM Statement Spring 2021",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Pre%20DSM%20Statement%20Infographic%20Spring%202021.pdf"
+    },
+    {
+      "name": "Subject Enrolment Exercise Summer 2021",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Subject%20Enrolment%20Exercise%20Summer%202021.pdf"
+    },
+    {
+      "name": "International Booklet 2021",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/International_booket2021.pdf"
+    },
+    {
+      "name": "Spring 2021 DSM",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Spring%202021%20DSM%20Infographics.pdf"
+    },
+    {
+      "name": "Spring 2020 DSM",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Spring%202020%20DSM.pdf"
+    },
+    {
+      "name": "Fall 2019 DSM",
+      "content": "",
+      "type": "pdf",
+      "url": "https://rootsite.sgp1.cdn.digitaloceanspaces.com/resources/archives/Fall%202019%20DSM.pdf"
+    }
+  ],
+  "it-help": []
+}

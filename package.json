@@ -1,0 +1,50 @@
+{
+  "name": "sutd-root-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.9.0",
+    "@emotion/styled": "^11.8.1",
+    "@fortawesome/fontawesome-svg-core": "^6.1.1",
+    "@fortawesome/free-regular-svg-icons": "^6.1.1",
+    "@fortawesome/free-solid-svg-icons": "^6.1.1",
+    "@fortawesome/react-fontawesome": "^0.1.18",
+    "@heroicons/react": "^2.2.0",
+    "@iconify/icons-mdi": "^1.2.39",
+    "@iconify/react": "^4.0.1",
+    "@mui/material": "^5.6.3",
+    "antd": "^5.26.0",
+    "formik": "^2.2.9",
+    "google-map-react": "^2.2.0",
+    "jwt-decode": "^3.1.2",
+    "next": "12.1.0",
+    "react": "17.0.2",
+    "react-calendar": "^6.0.0",
+    "react-copy-to-clipboard": "^5.0.4",
+    "react-datepicker": "8.7.0",
+    "react-dom": "17.0.2",
+    "react-easy-swipe": "^0.0.23",
+    "react-hook-form": "^7.30.0",
+    "react-icons": "^4.7.1",
+    "react-scroll": "^1.8.9",
+    "styled-components": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "@types/react": "^18.3.23",
+    "autoprefixer": "^10.4.4",
+    "axios": "^0.26.1",
+    "eslint": "8.11.0",
+    "eslint-config-next": "12.1.0",
+    "postcss": "^8.4.12",
+    "postcss-import": "^14.1.0",
+    "tailwindcss": "^3.0.23",
+    "typescript": "^5.8.3"
+  }
+}

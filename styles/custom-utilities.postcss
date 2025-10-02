@@ -1,0 +1,248 @@
+.microsite-sub-header h3 {
+  @apply text-4xl inline py-2 border-b-4 border-microsite-primary;
+}
+
+.microsite-card-sub-header h3 {
+  @apply text-microsite-secondary text-xl;
+}
+
+.bg-light-brown {
+  background-color: #efe5d5;
+}
+
+.bg-bright-green {
+  background-color: #22c49b;
+}
+
+.bg-light-pink {
+  background-color: #ff5757;
+}
+
+.bg-navy {
+  background-color: #19384d;
+}
+
+.active-root-red {
+  @apply border-b-2 border-root-red;
+}
+
+.text-9xl {
+  font-size: 9rem;
+}
+
+.neg-mt-150px {
+  margin-top: -150px;
+}
+
+.nav-link {
+  @apply ml-5 lg:ml-10 my-2 py-2 font-medium tracking-wide uppercase border-b-2 border-transparent;
+}
+
+.nav-link a {
+  @apply !py-2;
+}
+
+.nav-link a:hover {
+  @apply text-white border-b-2 border-white;
+}
+
+.nav-state-enabled li {
+  @apply ml-6 py-2 font-medium tracking-wide uppercase border-b-2 border-transparent;
+}
+
+.nav-state-enabled a:hover {
+  @apply transform duration-300 scale-150 text-black font-bold;
+}
+
+.page-title {
+  @apply text-5xl font-semibold tracking-wide uppercase;
+}
+
+.heading {
+  @apply text-4xl font-semibold tracking-wide uppercase;
+}
+
+.gray-heading {
+  @apply text-2xl font-semibold tracking-wide uppercase text-gray-400;
+}
+
+.section-container {
+  @apply py-12 px-10 lg:py-12 lg:px-20 xl:px-48;
+}
+
+.first-section-container {
+  @apply section-container mt-20;
+}
+
+.shadow-header {
+  @apply absolute text-6xl font-extrabold tracking-widest leading-none text-gray-200 opacity-75 uppercase -z-1;
+}
+
+.shadow-header-lg {
+  @apply absolute text-9xl font-extrabold tracking-widest leading-none text-gray-200 opacity-75 uppercase -z-1;
+}
+
+.quote {
+  @apply text-3xl py-8;
+}
+
+.button-primary{
+  @apply rounded-2xl bg-root-red-primary text-white p-3 flex items-center justify-center
+}
+
+@media (max-width: 768px) {
+  .shadow-header {
+    @apply text-5xl;
+  }
+
+  .quote {
+    @apply text-2xl;
+  }
+}
+
+#stuorgnavbar ul li:hover, #resourcesidebar ul li:hover{
+    @apply bg-[#555];
+}
+
+#stuorgnavbar ul li.active{
+    @apply bg-root-red text-white
+}
+
+
+#stuorgs .ant-card-meta-title{
+    @apply text-lg 
+}
+
+#stuorgs .ant-card-actions{
+    @apply mt-auto
+}
+
+/* TEXTS */
+
+.h2-title {
+  @apply text-xl font-semibold tracking-wide;
+}
+
+.list {
+  @apply border-b-2 border-transparent cursor-pointer pt-2;
+}
+
+.list:hover {
+  @apply text-red-900;
+}
+
+.header{
+  @apply text-4xl 2xl:text-6xl
+}
+
+.subheader{
+  @apply text-2xl 2xl:text-3xl
+}
+
+.rootfamilybanner{
+    @apply h-[400px] 2xl:h-[500px]
+}
+
+.default-margin{
+    @apply px-6 lg:mx-40
+}
+
+.aboutcard{
+    @apply md:flex-row flex-col
+}
+
+/* COLORS */
+
+.orp-gradient {
+  @apply bg-gradient-to-r from-orange-400 via-red-500 to-pink-500;
+}
+
+/* CARDS */
+
+.card-border {
+  @apply border-2 w-full border-gray-900 p-10 cursor-pointer;
+}
+
+.card-border:hover {
+  @apply transition duration-500 ease-in-out orp-gradient shadow-md border-0 transform -translate-y-1 scale-105;
+}
+
+.dl-card-no-border:hover {
+  @apply transition duration-500 ease-in-out shadow-md transform -translate-y-1 scale-105 bg-white;
+}
+
+/* BUTTONS */
+
+.btn {
+  @apply border-2 shadow-md px-5 py-2  text-white rounded-full font-semibold uppercase tracking-wider cursor-pointer;
+}
+
+.btn:hover {
+  @apply bg-white text-gray-800 border-white transition duration-500 ease-in-out transform -translate-y-1 scale-105;
+}
+
+/* Open House Styling */
+.openhouse-h1 {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.openhousefifthrow-featured-name {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+  text-shadow: #000000 2px 2px;
+}
+.openhouse-h2 {
+  font-family: Poppins;
+  font-weight: 600;
+}
+
+.openhousefifthrow-name {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+  text-shadow: #000000 2px 2px;
+}
+
+.openhousefifthrowcluster-name {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+  text-shadow: #8b7afe 3px 3px;
+}
+
+.openhousehomeheader-name {
+  font-family: Poppins;
+  font-weight: 700;
+  font-style: italic;
+  text-shadow: #02a21f 3px 3px;
+}
+
+.openhouse-link {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.openhouse-btn {
+  border-radius: 0.5em;
+  text-transform: uppercase;
+  color: #FFFCF7;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: italic;
+  text-transform: uppercase;
+  padding: 0.4em 1.5em;
+}
+
+.openhouse-nav {
+  border-bottom: 5px solid #8b7afe;
+}
+
+.openhouse-p {
+  font-family: Open Sans;
+  font-size: 400;
+}
